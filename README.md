@@ -1,1 +1,3 @@
-[![My GitHub stats](https://github-stats-extended.vercel.app/api?username=rattyboxx)](https://github.com/stats-organization/github-stats-extended)
+<p align="middle">
+    <img align="centre" src="https://github-stats-extended.vercel.app/api?username=rattyboxxx&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=00000000&theme=tokyonight" height=180px/><img height="120px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rattyboxxx&hide=html,jupyter%20notebook&hide_title=true&hide_border=true&layout=compact&langs_count=8&theme=tokyonight&bg_color=00000000" />
+</p>
